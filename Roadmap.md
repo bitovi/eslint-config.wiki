@@ -2,6 +2,7 @@
 
 ## Future
 
+- Add Angular Performance-related template rules from `@angular-eslint/template`
 - Research for possible SEO improving rules
 - Review Lighthouse metrics for possible rules to improve Lighthouse scores
 
