@@ -1,8 +1,8 @@
 ## In Progress
 - Research for possible SEO improving rules
+- Add Angular Performance-related template rules from `@angular-eslint/template`
 
 ## Future
-- Add Angular Performance-related template rules from `@angular-eslint/template`
 - Review Lighthouse metrics for possible rules to improve Lighthouse scores
 - angular/seo-friendly-route-paths
 
