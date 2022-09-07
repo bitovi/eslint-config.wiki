@@ -1,8 +1,8 @@
 ## In Progress
 - Research for possible SEO improving rules
+- Review Lighthouse metrics for possible rules to improve Lighthouse scores
 
 ## Future
-- Review Lighthouse metrics for possible rules to improve Lighthouse scores
 - angular/seo-friendly-route-paths
 
 ## Completed
